@@ -35,3 +35,7 @@
 
 - Document project publicly on Zulip and GitHub
 - Follow Community Contribution Guidelines and Code of Conduct
+
+### Notes
+
+There is no guarantee that these projects will be used for GSoC future participations
