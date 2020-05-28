@@ -1,0 +1,24 @@
+## Project Ideas
+
+
+| Project | Description |
+|---------|------------------------------------------------------|
+| Equal | Proposed as a project for Google Summer of Code 2020 |
+| Bot | A bot for GitHub to label issues and PRs |
+
+## Project Workflow
+
+Criteria:
+- At least 5 interested people.
+- Pod Contents: 1 PM, 2 Coders, 1 QA, 1 Designer
+- HANDS OFF approach → setup the repo, give maintainer access
+- Monthly Report
+
+Setup: 
+- 1 Zulip stream
+- 1 Zulip Tag
+- 1 GitHub Team
+- 1 Repo
+- Google Calendar events
+    - 1 weekly meeting, they have to schedule themselves
+    - Only hangout available.
