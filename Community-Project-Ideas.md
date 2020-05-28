@@ -1,5 +1,5 @@
 
-## Project Ideas
+## Project Ideas
 
 
 | Project | Description |
@@ -7,7 +7,7 @@
 | Equal | Proposed as a project for Google Summer of Code 2020 |
 | Bot | A bot for GitHub to label issues and PRs |
 
-## Project Workflow
+## Project Workflow
 
 ### Criteria
 
@@ -16,7 +16,7 @@
 - HANDS OFF approach → setup the repo, give maintainer access
 - Monthly Report
 
-### Setup
+### Setup
 
 **By admins:**
 - 1 Zulip stream
