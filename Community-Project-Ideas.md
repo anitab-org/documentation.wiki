@@ -27,5 +27,11 @@
 **By team:**
 - Google Calendar events
     - 1 weekly meeting, they have to schedule themselves
-    - Only hangout available.
-- Repository setup (README, CONTRIBUTING, etc)
+    - 1 Product Roadmap meet
+    - Only hangout available
+- Repository setup (e.g.: README, CONTRIBUTING, etc)
+
+### Requirements
+
+- Document project publicly on Zulip and GitHub
+- Follow Community Contribution Guidelines and Code of Conduct
