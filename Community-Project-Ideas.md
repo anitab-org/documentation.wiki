@@ -9,17 +9,23 @@
 
 ## Project Workflow
 
-Criteria:
+### Criteria
+
 - At least 5 interested people.
 - Pod Contents: 1 PM, 2 Coders, 1 QA, 1 Designer
 - HANDS OFF approach → setup the repo, give maintainer access
 - Monthly Report
 
-Setup: 
+### Setup
+
+**By admins:**
 - 1 Zulip stream
 - 1 Zulip Tag
 - 1 GitHub Team
-- 1 Repo
+- 1 Repository creation
+
+**By team:**
 - Google Calendar events
     - 1 weekly meeting, they have to schedule themselves
     - Only hangout available.
+- Repository setup (README, CONTRIBUTING, etc)
